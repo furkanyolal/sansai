@@ -1,0 +1,32 @@
+# VSCode settings
+.vscode/
+
+# Construct 2 backup files
+*.capx.backup
+*.caproj.backup
+*.autosave
+*.backup
+*.capx.*
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Build output
+dist/
+build/
+out/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Misc
+*.tmp
+*.swp
+*.swo
+.idea/
